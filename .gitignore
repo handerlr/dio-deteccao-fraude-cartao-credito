@@ -1,0 +1,14 @@
+# Ambientes virtuais
+venv/
+.venv/
+__pycache__/
+
+# Dados locais (não subir CSVs grandes)
+*.csv
+
+# Checkpoints do Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
